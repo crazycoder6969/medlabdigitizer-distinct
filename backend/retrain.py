@@ -1,0 +1,2 @@
+# Placeholder retraining script; scans data/corrections and (in a full setup) triggers spaCy training.
+print("Retraining pipeline placeholder. Convert corrections to training examples and fine-tune spaCy NER.")

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MedLabDigitizer – Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>MedLabDigitizer</h1>
+    <p>Upload a lab report (PDF/JPG/PNG) to extract patient details & test results.</p>
+  </header>
+
+  <main>
+    <section class="panel left">
+      <form id="uploadForm">
+        <input type="file" id="file" accept="application/pdf,image/*" required />
+        <button type="submit">Upload & Extract</button>
+      </form>
+      <div id="preview"></div>
+    </section>
+
+    <section class="panel right">
+      <h2>Extracted JSON</h2>
+      <pre id="json"></pre>
+    </section>
+  </main>
+
+  <footer>
+    <small>Distinct UI: canvas overlays + confidence bars • For education only</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
